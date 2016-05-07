@@ -1,6 +1,7 @@
 ## Welcome to the vvlogic x1 wiki!
 
-# vvlogic x1 is opensource rf signal generator
+# vvlogic x1 
+# A opensource rf signal generator
 
 
 ## Main Features
