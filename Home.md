@@ -1,9 +1,9 @@
-Welcome to the vvlogic x1 wiki!
+## Welcome to the vvlogic x1 wiki!
 
-vvlogic x1 is opensource rf signal generator
+# vvlogic x1 is opensource rf signal generator
 
 
-Main Features
+## Main Features
 1. Generate RF carrier wave from 1KHz - 4GHz.
 2. Adjustable power from -20dbm to 10dbm  with step 0.5dbm(only available for 20MHz - 4GHz).   
 3. Ouptut power can be calibrated. 
