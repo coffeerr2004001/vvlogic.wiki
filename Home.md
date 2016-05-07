@@ -12,3 +12,11 @@
 5. Internal VCTCXO with 2ppm initial accuracy and can be calibrated to about 200ppb.
 6. Internal and external clock source can be select.
 7. Multi channel harmonic filter, to enhance harmonic contents (SFDR) to -25db(1KHz  - 2.2GHz) and -17db(1KHz  - 2.2GHz).
+
+## How to Connect and control this device?
+### 1. Use AT command via a USB - serial Port:
+Example:
+*****
+### 1. Use a demo app:
+Link:
+*****
