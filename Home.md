@@ -20,7 +20,7 @@ actually other baud rate should also work because fdti usb-serial can automatica
 All commands should end with '\r\n'.
 
 Example:
-#### 1. set frequency:
+#### set frequency:
 AT+SETFREQ=10MHZ.
 AT+SETFREQ=10KHZ.
 AT+SETFREQ=10HZ.
@@ -31,13 +31,13 @@ AT+SETFREQ=4000000000HZ,GAIN=10.
 AT+SETFREQ=4000000000HZ,POWER=10DBM.
 AT+SETFREQ=4000000000HZ,POWER=-10DBM.
 
-#### 2. set gain only:
+#### set gain only:
 AT+SETGAIN=0.
 AT+SETGAIN=15.
 
 gain range from 0 - 63.
 
-#### 3. calibration gain:
+#### calibration gain:
 AT+CALIBGAIN=1,INDEX=10.
 AT+CALIBGAIN=10,INDEX=5.
 AT+CALIBGAIN=10,INDEX=50.
