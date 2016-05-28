@@ -15,7 +15,36 @@
 
 ## How to Connect and control this device?
 ### 1. Use AT command via a USB - serial Port:
+All commands can be send by a serial console, with baud rate 115200, 8n1.
+actually other baud rate should also work because fdti usb-serial can automatically adapt to different baudrates.
+All commands should end with '\r\n'.
+
 Example:
+#### 1. set frequency:
+AT+SETFREQ=10MHZ.
+AT+SETFREQ=10KHZ.
+AT+SETFREQ=10HZ.
+
+AT+SETFREQ=10MHZ,GAIN=10.
+AT+SETFREQ=4000000000HZ,GAIN=10.
+
+AT+SETFREQ=4000000000HZ,POWER=10DBM.
+AT+SETFREQ=4000000000HZ,POWER=-10DBM.
+
+#### 2. set gain only:
+AT+SETGAIN=0.
+AT+SETGAIN=15.
+
+gain range from 0 - 63.
+
+#### 3. calibration gain:
+AT+CALIBGAIN=1,INDEX=10.
+AT+CALIBGAIN=10,INDEX=5.
+AT+CALIBGAIN=10,INDEX=50.
+
+This command is for calibration, 
+user can adjust gain, to make output power = -10dbm.
+
 *****
 ### 2. Use a demo app:
 Link(github):
@@ -23,6 +52,7 @@ Link(github):
 
 ## Usb driver:
 *****
+http://www.ftdichip.com/Drivers/VCP.htm
 
 
 
