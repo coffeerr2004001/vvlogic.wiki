@@ -21,9 +21,9 @@ All commands should end with '\r\n'.
 
 Example:
 #### set frequency:
-AT+SETFREQ=10MHZ.
-AT+SETFREQ=10KHZ.
-AT+SETFREQ=10HZ.
+######AT+SETFREQ=10MHZ.
+######AT+SETFREQ=10KHZ.
+######AT+SETFREQ=10HZ.
 
 AT+SETFREQ=10MHZ,GAIN=10.
 AT+SETFREQ=4000000000HZ,GAIN=10.
